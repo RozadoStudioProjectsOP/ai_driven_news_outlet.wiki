@@ -12,6 +12,10 @@
 - 
 ```
 ---
+## 03.03.2023
+### Greg
+- Working on layout design and looking at options for re-writing articles
+- Will continue layout design and research
 ## 01.03.2023
 ### Greg
 - Have created initial react app using vite (with typescipt)
