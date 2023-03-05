@@ -1,0 +1,21 @@
+# Drop your 3 Questions in here *Wednesdays & Fridays*
+## `DD.MM.YYYY`
+- _What have you done?_
+- _What are you going to do?_
+- _What are your obstacles?_
+---
+### Markdown <sub><sup>*Copy me!*</sup></sub>
+```markdown
+## 
+- 
+- 
+- 
+```
+---
+## 01.03.2023
+### Greg
+- Have created initial react app using vite (with typescipt)
+- Will research machine learning options for re-writing articles
+- Forgot to create a new branch for the app creation, hopefully we can let this slide at this early stage? Will create a branch for further work
+
+
